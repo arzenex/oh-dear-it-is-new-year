@@ -334,7 +334,17 @@ function warmPhotos(){
  loadMemories()
 }
 const MS={i:-1}
-const captions=["तीन मुस्कानें गिनी थीं, फिर आस्तीन का फूल भी हँस पड़ा।","लाल कंबल के पीछे से झाँकती वो नन्ही सी मुस्कान देखी?","बीच में ज़रा सी जगह थी, एक मुस्कान और समा गई।","इतनी हँसी आई कि आँखें बंद हो गईं। यही वाली फ़ोटो रखना।","दो मुस्कानें, एक पाउट और कंधे पर नन्हा सा हाथ।","पाँचों फ़्रेम में आ गए। अब ज़रा मेरा नीला बो भी देखो!","पेड़ की छाँव में तय हुआ था, आज दोनों सीरियस रहेंगे। एक से नहीं हुआ।","दीवार पर दो तस्वीरें हैं। तीसरी के लिए ये वाली कैसी रहेगी?","तुम्हारा सुनहरा हार, वो झुमका और पर्दों से छनती हुई धूप।"]
+const captions=[
+  "Three stars, one constellation.",
+  "A little universe of our own.",
+  "A harmony written in the stars.",
+  "A constellation of laughter.",
+  "Little stars, infinite affection.",
+  "Five stars, a thousand memories.",
+  "Two stars, one orbit.",
+  "Where stars align and happiness shines.",
+  "Two souls, a timeless radiance."
+]
 const reflection=document.createElement('canvas')
 reflection.width=300;reflection.height=100
 reflection.style.cssText='position:absolute;top:76%;width:min(62vw,420px);height:15%;transform:translateX(-50%);mix-blend-mode:screen;mask-image:radial-gradient(ellipse,#000 10%,transparent 70%);pointer-events:none'
